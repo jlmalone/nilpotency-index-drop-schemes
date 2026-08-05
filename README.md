@@ -42,6 +42,8 @@ submission.
 
 ## Contents
 
+- [Publication handoff](PUBLICATION_HANDOFF.md): current truth, exact next
+  sequence, stopping rules, venue path, and prioritized research upgrades.
 - [Manuscript](paper/nilpotency_index_drop_schemes.tex): self-contained
   theorem, proof, comparison, and limitations.
 - [Novelty review](NOVELTY_REVIEW.md): closest-known-result comparison, exact
